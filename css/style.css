@@ -1,0 +1,194 @@
+/* Reset */
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    }
+    
+    /* Page Background */
+    body{
+    background: linear-gradient(135deg,#667eea,#764ba2);
+    min-height:100vh;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+    
+    /* Container center */
+    .container{
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    width:100%;
+    }
+    
+    /* Todo Card */
+    .todo-box{
+    background:white;
+    padding:40px;
+    border-radius:15px;
+    width:100%;
+    max-width:650px;
+    min-height:350px;
+    box-shadow:0 15px 40px rgba(0,0,0,0.25);
+    transition:0.3s;
+    }
+    
+    /* Title */
+    .todo-box h2{
+    font-weight:600;
+    color:#333;
+    letter-spacing:1px;
+    }
+    
+    /* Input Field */
+    #taskInput{
+    padding:12px;
+    font-size:16px;
+    border-radius:8px;
+    border:1px solid #ddd;
+    }
+    
+    /* Add Button */
+    #addTaskBtn{
+    padding:10px 20px;
+    font-weight:500;
+    border-radius:8px;
+    }
+    
+    /* Task List */
+    #taskList{
+    margin-top:15px;
+    }
+    
+    /* Task Item */
+    .list-group-item{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:12px 15px;
+    border-radius:8px;
+    margin-bottom:10px;
+    font-size:17px;
+    transition:0.2s;
+    }
+    
+    /* Hover effect */
+    .list-group-item:hover{
+    background:#f5f7ff;
+    transform:scale(1.01);
+    }
+    
+    /* Completed Task */
+    .completed{
+    text-decoration:line-through;
+    color:gray;
+    }
+    
+    /* Task buttons */
+    .task-buttons button{
+    margin-left:6px;
+    border:none;
+    padding:6px 10px;
+    border-radius:6px;
+    cursor:pointer;
+    }
+    
+    /* Edit Button */
+    .edit-btn{
+    background:#ffc107;
+    color:white;
+    }
+    
+    /* Delete Button */
+    .delete-btn{
+    background:#dc3545;
+    color:white;
+    }
+    
+    /* Complete Button */
+    .complete-btn{
+    background:#28a745;
+    color:white;
+    }
+    /* Header section */
+.todo-header{
+    text-align:center;
+    margin-bottom:25px;
+    }
+    
+    /* Title */
+    .todo-header h2{
+    font-size:28px;
+    font-weight:600;
+    color:#333;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    gap:10px;
+    }
+    
+    /* Icon */
+    .todo-header h2 i{
+    background:#667eea;
+    color:white;
+    padding:10px;
+    border-radius:50%;
+    font-size:18px;
+    }
+    
+    /* Subtitle */
+    .subtitle{
+    font-size:14px;
+    color:#777;
+    margin-top:5px;
+    }
+    /* Small Screen */
+    @media(max-width:576px){
+    
+    .todo-box{
+    padding:25px;
+    max-width:95%;
+    }
+    
+    .todo-box h2{
+    font-size:22px;
+    }
+    
+    #taskInput{
+    font-size:14px;
+    }
+    /* Header section */
+.todo-header{
+text-align:center;
+margin-bottom:25px;
+}
+
+/* Title */
+.todo-header h2{
+font-size:28px;
+font-weight:600;
+color:#333;
+display:flex;
+align-items:center;
+justify-content:center;
+gap:10px;
+}
+
+/* Icon */
+.todo-header h2 i{
+background:#667eea;
+color:white;
+padding:10px;
+border-radius:50%;
+font-size:18px;
+}
+
+/* Subtitle */
+.subtitle{
+font-size:14px;
+color:#777;
+margin-top:5px;
+}
+    }
